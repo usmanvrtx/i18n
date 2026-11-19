@@ -1,5 +1,7 @@
 ## 1.1.1-wip
 
+- Add migration guide from `package:intl` (`README.md` and
+  `example/intl_to_intl4x.dart`).
 - Fix zoned `DateTimeFormat.time` and date-only formatters on native platforms
   ignoring the date or time of day when resolving time zone names.
 
