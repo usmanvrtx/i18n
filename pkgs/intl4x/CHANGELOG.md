@@ -1,5 +1,9 @@
 ## 1.1.1-wip
 
+- Throw `UnsupportedError` on native platforms for unimplemented `NumberFormat`
+  styles (`PercentStyle`, `CurrencyStyle`, `UnitStyle`), notations
+  (`CompactNotation`, `ScientificNotation`, `EngineeringNotation`), and currency
+  options instead of silently formatting as plain decimals.
 - Fix zoned `DateTimeFormat.time` and date-only formatters on native platforms
   ignoring the date or time of day when resolving time zone names.
 
