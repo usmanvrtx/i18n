@@ -105,7 +105,7 @@ enum _MonthStyle {
   const _MonthStyle([this._jsName]);
 }
 
-class _FormatterBaseECMA extends FormatterBaseImpl {
+final class _FormatterBaseECMA extends FormatterBaseImpl {
   final Locale locale;
   final DateTimeFormatImpl impl;
   final _DateTimeFormat dateTimeFormat;
@@ -126,7 +126,7 @@ class _FormatterBaseECMA extends FormatterBaseImpl {
       dateTimeFormat.formatRange(start.js, end.js);
 }
 
-class _FormatterECMA extends FormatterImpl {
+final class _FormatterECMA extends FormatterImpl {
   final Locale locale;
   final _DateTimeJSOptions Function(bool omitMinute) _optionsJS;
   final DateTimeFormatImpl impl;
@@ -193,7 +193,7 @@ class _FormatterECMA extends FormatterImpl {
       _FormatterZonedECMA(TimeZoneType.shortOffset, this);
 }
 
-class _FormatterZonedECMA extends FormatterZonedImpl {
+final class _FormatterZonedECMA extends FormatterZonedImpl {
   final _FormatterECMA _formatter;
 
   _FormatterZonedECMA(TimeZoneType timeZoneType, this._formatter)
