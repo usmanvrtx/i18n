@@ -1,5 +1,8 @@
-## 1.1.1-wip
+## 2.0.0-wip
 
+- Breaking: Make `Locale`, `DateTimeFormat`, `DateTimeFormatterStandalone`,
+  `DateTimeFormatter`, `ZonedDateTimeFormatter`, `Notation`, and `FormatStyle`
+  `abstract final` classes so every public class in `package:intl4x` is `final`.
 - Fix zoned `DateTimeFormat.time` and date-only formatters on native platforms
   ignoring the date or time of day when resolving time zone names.
 
